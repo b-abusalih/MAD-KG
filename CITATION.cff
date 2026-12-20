@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: Please cite the journal article below and record the repository commit you used.
+type: dataset
+title: MAD-KG | Mobile app development text collections
+authors:
+- family-names: Abu-Salih
+  given-names: Bilal
+url: https://github.com/b-abusalih/MAD-KG
+keywords:
+- knowledge-graph
+- mobile-app-development
+- information-extraction
+- ontology
+- natural-language-processing
+- dataset
+preferred-citation:
+  type: article
+  title: 'MAD-KG: A Hybrid Knowledge Graph Construction Framework for Mobile App Development Domain'
+  authors:
+  - family-names: Abu-Salih
+    given-names: Bilal
+  - family-names: Alotaibi
+    given-names: Salihah
+  - family-names: Alkhathami
+    given-names: Mohammed
+  - family-names: Abukhurma
+    given-names: Ruba
+  - family-names: Elshqeirat
+    given-names: Basima
+  - family-names: Alsawalqah
+    given-names: Hamad
+  - family-names: Almiani
+    given-names: Muder
+  journal: 'Software: Practice and Experience'
+  year: 2026
+  volume: 56
+  issue: 11
+  start: 1390
+  end: 1410
+  doi: 10.1002/spe.70093
+  url: https://doi.org/10.1002/spe.70093
