@@ -1,0 +1,21 @@
+Source file,Label,Rows
+github_issues_5000.csv,Code Improvement,750
+github_issues_5000.csv,Bug Fix,733
+github_issues_5000.csv,Testing Issue,718
+github_issues_5000.csv,Dependency Update,707
+github_issues_5000.csv,Release Note,706
+github_issues_5000.csv,Security Fix,700
+github_issues_5000.csv,Feature Request,686
+stackoverflow_questions_10000.csv,Question,1717
+stackoverflow_questions_10000.csv,Bug Report,1715
+stackoverflow_questions_10000.csv,Discussion,1672
+stackoverflow_questions_10000.csv,Best Practice,1645
+stackoverflow_questions_10000.csv,Performance Issue,1638
+stackoverflow_questions_10000.csv,Testing Issue,1613
+tweets_5000.csv,Performance Issue,774
+tweets_5000.csv,Bug Report,718
+tweets_5000.csv,Question,717
+tweets_5000.csv,Feature Request,712
+tweets_5000.csv,Security Issue,703
+tweets_5000.csv,Discussion,691
+tweets_5000.csv,Feedback,685
